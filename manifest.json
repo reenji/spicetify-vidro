@@ -1,0 +1,11 @@
+{
+    "name": "Vidro",
+    "description": "Dark glass over your own wallpaper. Pick any image and the accent colour comes from it.",
+    "preview": "preview.png",
+    "readme": "README.md",
+    "usercss": "user.css",
+    "schemes": "color.ini",
+    "include": ["https://cdn.jsdelivr.net/gh/reenji/spicetify-vidro@main/theme.js"],
+    "authors": [{ "name": "reenji", "url": "https://github.com/reenji" }],
+    "tags": ["dark", "glass", "wallpaper", "blur"]
+}
