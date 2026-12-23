@@ -15,8 +15,8 @@ Dark glass for Spotify, over **your own wallpaper**. A theme for
 
 ## Install
 
-**Marketplace:** open Marketplace in Spotify, go to Themes, search for *Vidro* and
-install it.
+**Marketplace:** open Marketplace in Spotify, go to Themes, sort by *Newest* and
+install *Vidro*. The search box only looks through the themes already loaded.
 
 **By hand** (Linux and macOS):
 
